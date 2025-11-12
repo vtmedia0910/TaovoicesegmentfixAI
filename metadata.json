@@ -1,0 +1,5 @@
+{
+  "name": "BẢN CUỐI FIX AI Tạo Voice Seggment Dành Cho Mọi Nội Dung",
+  "description": "An application for sentence segmentation (Step 1), mandatory 15-22 syllable segment creation (Step 2 - Local Code), and a professional AI-integrated editor (Step 3).",
+  "requestFramePermissions": []
+}
